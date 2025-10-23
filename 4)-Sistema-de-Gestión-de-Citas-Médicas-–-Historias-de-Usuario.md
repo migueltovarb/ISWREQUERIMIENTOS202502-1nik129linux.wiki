@@ -1,4 +1,3 @@
-<h1>🏥 Sistema de Gestión de Citas Médicas – Historias de Usuario</h1>
 <p>Este índice enlaza cada historia de usuario (HU) con su issue correspondiente en GitHub.</p>
 
 <ul>
@@ -30,6 +29,3 @@
   <li><a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/25">HU-23 – Reportes Personales</a></li>
   <li><a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/26">HU-24 – Reportes Generales (Administrador)</a></li>
 </ul>
-
-<p><strong>Total:</strong> 26 Historias de Usuario (incluyendo sub-historias HU-08A/B y HU-13A/B)</p>
-<p>📅 <em>Última actualización: 2025-10-22</em></p>
