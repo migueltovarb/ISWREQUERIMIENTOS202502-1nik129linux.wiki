@@ -34,16 +34,6 @@ Centralizar y digitalizar el proceso de gestión de citas médicas, mejorando la
 
 ---
 
-## Tecnologías Utilizadas
-
-* **Frontend:** HTML5, CSS3, JavaScript, Bootstrap.
-* **Backend:** Node.js / Express.js.
-* **Base de Datos:** MySQL.
-* **Control de Versiones:** Git y GitHub.
-* **Documentación:** SRS, diagramas UML y wireframes desarrollados para la asignatura.
-
----
-
 ## Documentación del Proyecto (SRS)
 
 Toda la documentación formal del sistema, incluyendo la **Especificación de Requerimientos de Software (SRS)**, **diagramas UML**, **wireframes** y **análisis del sistema**, está disponible en la **Wiki del proyecto**.
