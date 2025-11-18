@@ -43,7 +43,7 @@
 | 🔍 | HU-20 | Consulta General de Citas | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/22) |
 | ✅ | HU-21 | Confirmaciones de Cita | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/23) |
 | 🔔 | HU-22 | Notificaciones de Errores o Confirmaciones | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/24) 
-| 🔔 |HU-27 | Notificaciones de Recordatorios| [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/27)|
+| 🔔 |HU-23 | Notificaciones de Recordatorios| [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/27)|
 
 
 
@@ -51,5 +51,5 @@
 
 | Emoji | ID | Título | Enlace |
 |-------|----|--------|--------|
-| 📊 | HU-23 | Reportes Personales | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/25) |
-| 📈 | HU-24 | Reportes Generales (Administrador) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/26) |
+| 📊 | HU-24 | Reportes Personales | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/25) |
+| 📈 | HU-25 | Reportes Generales (Administrador) | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/26) |
