@@ -42,7 +42,10 @@
 | 📅 | HU-19 | Agenda Médica | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/21) |
 | 🔍 | HU-20 | Consulta General de Citas | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/22) |
 | ✅ | HU-21 | Confirmaciones de Cita | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/23) |
-| 🔔 | HU-22 | Notificaciones de Errores o Confirmaciones | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/24) |
+| 🔔 | HU-22 | Notificaciones de Errores o Confirmaciones | [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/24) 
+| 🔔 |HU-27 | Notificaciones de Recordatorios| [Ver Issue](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1nik129linux/issues/27) 
+|
+
 
 ## Reportes
 
